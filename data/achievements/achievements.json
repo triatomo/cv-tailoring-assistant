@@ -65,9 +65,9 @@
     "company": "Klarna Bank AB",
     "role": "Data Engineer",
     "date_range": "12/2021 - 01/2026",
-    "text": "Built and maintained production-grade ETL pipelines in Python and SQL on Redshift, orchestrated with Airflow and tested with pytest, delivering trusted, analytics-ready datasets for regulatory and credit reporting under GDPR. Supported Klarna’s market launches and banking license requirements and reduced relative unpaid delinquency rates by 20%.",
-    "tags": ["etl", "pipeline", "sql", "redshift", "airflow", "testing", "regulatory", "gdpr", "credit-reporting"],
-    "highlights": ["Supported Klarna’s market launches and banking license requirements", "reduced relative unpaid delinquency rates by 20%"]
+    "text": "Led multiple debt reporting projects across France, DACH, and the US, building production-grade pipelines in Python, Java, and SQL on Redshift, using Kafka as a data source, Flink for real-time processing, and Spark for batch, orchestrated with Airflow and tested with pytest, for regulatory and credit reporting, with GDPR compliance in European markets. Supported Klarna’s market launches and banking license requirements and contributed to an estimated 20% average reduction in relative unpaid delinquency rates across markets.",
+    "tags": ["etl", "pipeline", "sql", "redshift", "airflow", "testing", "regulatory", "gdpr", "credit-reporting", "debt-reporting", "multi-market", "java", "kafka", "flink", "spark", "streaming", "batch"],
+    "highlights": ["Supported Klarna’s market launches and banking license requirements", "estimated 20% average reduction in relative unpaid delinquency rates"]
   },
   {
     "id": "ach_08",
@@ -165,8 +165,8 @@
     "company": "Klarna Bank AB",
     "role": "AI Engineer",
     "date_range": "01/2026 - Present",
-    "text": "Own LLMOps observability and reliability for production model serving on Kubernetes and Triton, including a postprocessing pipeline refactor that cut production API response time by ~80% (p50: 33ms -> 6ms).",
-    "tags": ["llmops", "observability", "kubernetes", "monitoring", "performance", "triton", "model-serving"],
+    "text": "Refactored the postprocessing pipeline of a production ML service, which cut production API response time by ~80% (p50: 33ms -> 6ms).",
+    "tags": ["performance", "refactoring", "machine-learning", "latency"],
     "highlights": ["cut production API response time by ~80% (p50: 33ms -> 6ms)"]
   },
   {
@@ -177,5 +177,14 @@
     "text": "Reduced LLM inference costs in a production multi-modal pipeline by batching predictions into fewer calls and deduplicating redundant images before evaluation, cutting the volume of costly multi-modal inference calls.",
     "tags": ["llm", "cost-reduction", "multi-modal", "deduplication", "production-ai"],
     "highlights": ["cutting the volume of costly multi-modal inference calls"]
+  },
+  {
+    "id": "ach_21",
+    "company": "Klarna Bank AB",
+    "role": "AI Engineer",
+    "date_range": "01/2026 - Present",
+    "text": "Led and built, as the sole engineer, a live MCP integration that connects user requests in the company-wide AI tooling to the correct product catalog endpoints, letting data teams review and update product catalog data from an AI assistant. Covers the command-line toolset, cloud service, and single sign-on access design, with a projected annual saving of about 9,400 hours (about $2.9M contribution margin).",
+    "tags": ["mcp", "api", "integration", "ownership", "leadership", "llm", "sso", "access-control", "cli"],
+    "highlights": ["annual saving of about 9,400 hours (about $2.9M contribution margin)"]
   }
 ]

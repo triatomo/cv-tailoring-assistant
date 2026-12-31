@@ -7,7 +7,7 @@
       "keywords": ["Spain", "España", "Espana", "Madrid", "Barcelona", "Valencia", "Sevilla", "Seville", "Málaga", "Malaga", "Bilbao"]
     },
     "Thailand": {
-      "note": "Relocating to Thailand",
+      "note": "Based in Berlin, relocating to Thailand",
       "keywords": ["Thailand", "Bangkok", "Chiang Mai", "Phuket"]
     },
     "Remote Europe": {
@@ -21,8 +21,8 @@
   },
   "default_location": "EU citizen, open for relocating within EU or Asia",
   "default_headline": "Data Engineer - AI Platform",
-  "default_summary": "Data Engineer with 5+ years building scalable batch and real-time pipelines, and since 2026, the platform layer for production AI/ML systems — **LLM-powered agent tooling** using **pydantic-AI** and **OpenAI SDK**, **ML pipeline** reliability, and **AI** workflow observability. Strong in **SQL** and **ETL/ELT** on **AWS (Glue, EC2, Lambda, Redshift, SageMaker)**, **Airflow**, **Flink**, **Spark**, **Iceberg**, and **Kafka**, with a DevOps-oriented approach to **CI/CD**, **IaC**, and testing (**pytest**). Translates business and regulatory requirements into consistent, reusable data transformations — partnering closely with financial analysts and legal teams to keep metrics accurate across markets. Autonomous and curious, comfortable solving ambiguous problems with minimal supervision in fast-moving environments.",
-  "years_of_experience": "5+",
+  "default_summary": "Data Engineer with 7 years in data and AI, building scalable batch and real-time pipelines, and since 2026, the platform layer for production AI/ML systems — **LLM-powered agent tooling** using **pydantic-AI** and **OpenAI SDK** and **ML pipelines**. Strong in **SQL** and **ETL/ELT** on **AWS (Glue, EC2, Lambda, Redshift, SageMaker)**, **Airflow**, **Flink**, **Spark**, **Iceberg**, and **Kafka**, with a DevOps-oriented approach to **CI/CD**, **IaC**, and testing (**pytest**). Translates business and regulatory requirements into consistent, reusable data transformations — partnering closely with financial analysts and legal teams to keep metrics accurate across markets. Autonomous and curious, comfortable solving ambiguous problems with minimal supervision in fast-moving environments.",
+  "years_of_experience": "7",
   "domain": "banking sector and fintech at Klarna Bank AB, a licensed bank: data work under banking regulation and compliance rules (banking license requirements, regulatory reporting, GDPR)",
   "languages": ["English", "German", "Indonesian", "Spanish"],
   "term_evidence": {
@@ -64,21 +64,20 @@
     {
       "degree": "Master of Science (M.Sc.) in Industrial Engineering",
       "school": "Technische Universität Berlin",
-      "date_range": "01/2015 - 12/2017",
+      "date_range": "10/2015 - 09/2019",
       "thesis": "Improving Delivery Time with Predictive Analytics: A Case Study in E-Commerce"
     },
     {
       "degree": "Bachelor of Science (B.Sc.) in Industrial Engineering",
       "school": "Technische Universität Berlin",
-      "date_range": "01/2010 - 12/2015",
-      "thesis": "Eine Diskussion über die Kapitalverkehrskontrolle vor dem Hintergrund der Asienkrise"
+      "date_range": "10/2010 - 09/2015"
     }
   ],
   "personal_projects": [
     {
       "name": "CV Tailoring Assistant",
       "subtitle": "Agentic RAG Orchestration",
-      "date_range": "08/2026 - Present",
+      "date_range": "08/2026",
       "description": "A corrective-RAG pipeline that tailors CV bullets to a job description: hybrid retrieval (BM25 + vector search) and reranking surface relevant bullets, a self-check loop rewrites and verifies each against the source to prevent overclaiming."
     },
     {
@@ -103,7 +102,7 @@
       "categories": ["AI/ML Engineer", "AI Data Engineer", "Data Scientist", "AI Platform/Infra"],
       "skills": [
         "Apache Airflow", "Apache Spark", "Apache Superset", "Bitbucket", "Confluence", "Datadog", "Docker",
-        "FastAPI", "FastMCP", "GitHub", "Harness engineering", "Jira", "Kafka", "LLM orchestration", "Machine Learning", "MLOps",
+        "FastAPI", "FastMCP", "GitHub", "Harness engineering", "Jira", "Kafka", "LLM orchestration", "Machine Learning", "MCP", "MLOps",
         "OpenAI SDK", "pydantic-AI", "pytest", "Python", "RAG",
         "SQL", "Terraform", "Triton Inference Server"
       ]
