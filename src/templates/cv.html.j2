@@ -22,7 +22,7 @@
   h1 { color: var(--accent); font-size: 21pt; font-weight: 700; margin: 0 0 2pt; }
   .contact { font-size: 9.6pt; margin-bottom: 16pt; }
   .headline { font-size: 11.5pt; font-weight: 600; margin: 0 0 14pt; }
-  .summary { margin: 0 0 16pt; }
+  .summary { margin: 0 0 16pt; white-space: pre-line; }
   .section-title {
     color: var(--accent); font-size: 9.6pt; font-weight: 300; text-transform: uppercase;
     letter-spacing: 0.02em; margin: 0 0 9pt;
@@ -104,7 +104,12 @@
 
   <div class="section skills">
     <div class="section-title">{{ labels.skills }}</div>
+    {% if profile.skill_groups %}
+    {% for group, items in profile.skill_groups.items() %}<p><strong>{{ group }}:</strong> {{ items | join(", ") }}</p>{% endfor %}
+    {% else %}
     <p>{{ profile.skills | join(", ") }}</p>
+    {% endif %}
+    {% if profile.languages %}<p><strong>{{ labels.languages }}:</strong> {{ profile.languages | join(", ") }}</p>{% endif %}
     {% if profile.hobbies %}<p><strong>{{ labels.hobbies }}:</strong> {{ profile.hobbies }}</p>{% endif %}
   </div>
   {% endif %}

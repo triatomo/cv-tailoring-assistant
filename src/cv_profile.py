@@ -75,6 +75,8 @@ class Profile(BaseModel):
     skill_sets: Dict[str, SkillSet]
     default_skill_set: str  # used when no set lists the JD's role category
     skills: List[str] = []  # the set chosen for this JD; filled by with_skills()
+    # Optional labelled groups ("Business analysis" -> [...]); rendered instead of `skills` when set.
+    skill_groups: Dict[str, List[str]] = {}
     hobbies: Optional[str] = None
 
 

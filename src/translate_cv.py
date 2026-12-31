@@ -35,12 +35,12 @@ STYLE = {
 LABELS: Dict[str, Dict[str, str]] = {
     "en": {
         "html_lang": "en", "work_experience": "Work Experience", "education": "Education",
-        "personal_projects": "Personal Projects", "skills": "Skills", "hobbies": "Hobbies",
+        "personal_projects": "Personal Projects", "skills": "Skills", "languages": "Languages", "hobbies": "Hobbies",
         "thesis": "Thesis", "present": "Present",
     },
     "de": {
         "html_lang": "de", "work_experience": "Berufserfahrung", "education": "Ausbildung",
-        "personal_projects": "Persönliche Projekte", "skills": "Kenntnisse", "hobbies": "Hobbys",
+        "personal_projects": "Persönliche Projekte", "skills": "Kenntnisse", "languages": "Sprachen", "hobbies": "Hobbys",
         "thesis": "Abschlussarbeit", "present": "heute",
     },
 }
